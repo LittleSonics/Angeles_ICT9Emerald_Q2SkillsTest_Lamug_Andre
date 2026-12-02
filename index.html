@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> OBMC Enroll Now </title>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+	<style>
+
+		body{
+			background-image: url('OBMCWebsite.png');
+			background-size: cover;
+			background-color: #8088a8;
+			background-blend-mode: overlay;
+		}
+		.logo{
+			width: 50px;
+			height: 50pxpx;
+		}
+
+		.box{
+			background-color: rgba(255, 255, 255, 0.8);
+			padding: 10px;
+			border:5px;
+			margin: 100px;
+			margin-left: 200px;
+			margin-right: 200px;
+			border-radius: 5px;
+		}
+	</style>
+
+</head>
+<body>
+
+<div class="navigation">
+	<nav class="navbar bg-body-tertiary navbar-expand-lg">
+		<div class="container-fluid">
+			<a class="navbar-brand" href=#>
+				<img src="OBMCLogo.png" class="img-fluid d-inline-block logo" alt="Logo">
+			OBMC
+			</a>
+
+			<ul class="navbar-nav me-auto my-auto">
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text-primary" href="#"> Home</a>
+				</li>
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text-primary" href="#"> About Us</a>
+				</li>
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text-primary" href="#"> Campuses</a>
+				</li>
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text-primary-emphasis active"aria-current="page" href="#"> Enroll</a>
+				</li>
+
+				<li class="nav-item mx-4">
+					<a class="nav-link text-primary" href="#"> Contact Us</a>
+				</li>
+			</ul>
+		</div>
+	</nav>
+</div>
+
+<br>
+
+<div class="container-fluid">
+	<div class="box">
+	<form>
+		<h1 class="text-primary"> O.B.M.C. Enrollment Form</h1>
+		<h4 class="text-primary-emphasis"> Please fill out the form to enroll your child in OBMC.</h4>
+
+		<table class="table table-bordered">
+			<tr>
+				<th class="text-info-emphasis"> First Name</th>
+				<th class="text-info-emphasis"> Last Name</th>
+			</tr>
+			<tr>
+				<td><label for="firstName" class="form-label"> First Name: </label>
+				<input type="text" id="firstName" name="birthDate"></td>
+
+				<td><label for="lastName" class="form-label"> Last Name: </label>
+				<input type="text" id="lastName" name="birthDate"></td>
+			</tr>
+		</table>
+
+		<table class="table table-bordered " style="background-color:rgba(255, 255, 255, 0);">
+			<tr>
+				<th class="text-info-emphasis"> Birth Date </th>
+				<th class="text-info-emphasis"> Gender </th>
+				<th class="text-info-emphasis"> Grade Level</th>
+			</tr>
+
+			<tr>
+				<td><label for="birthDate" class="form-label"> Birth Date: </label>
+				<input type="date" id="birthDate" name="birthDate"></td>
+
+				<td><label for="gender" class="form-label"> Gender </label>
+				<select id="gender" name="gender">
+					<option value="male">Male</option>
+					<option value="female">Female</option>
+				</select></td>
+
+				<td><label for="gradeLevel"> Grade Level: </label>
+				<select id="gradeLevel">
+					<option value="Casa"> Casa </option>
+					<option value="Grade1"> Grade 1 </option>
+					<option value="Grade2"> Grade 2 </option>
+					<option value="Grade3"> Grade 3 </option>
+					<option value="Grade4"> Grade 4 </option>
+					<option value="Grade5"> Grade 5 </option>
+					<option value="Grade6"> Grade 6 </option>
+					<option value="Grade7"> Grade 7 </option>
+					<option value="Grade8"> Grade 8 </option>
+					<option value="Grade9"> Grade 9 </option>
+					<option value="Grade10"> Grade 10 </option>
+					<option value="Grade11"> Grade 11 </option>
+					<option value="Grade12"> Grade 12 </option>
+				</select></td>
+			</tr>
+		</table>
+
+		<table class="table table-bordered">
+			<tr>
+				<th class="text-info-emphasis">Email Address:</th>
+				<th class="text-info-emphasis">Phone Number:</th>
+			</tr>
+
+			<tr>
+				<td><label for="email"> Email Address:</label> 
+				<input type="text" id="email" name="email"></td>
+
+				<td><label for="phoneNumber"> Phone Number:</label>
+				<input type="text" id="phoneNumber" name="phoneNumber"></td>
+			</tr>
+
+			</table>
+
+			<table class="table table-bordered">
+				<tr>
+					 <th class="text-info-emphasis"> Your Message: </th>
+				</tr>
+			</table>
+
+			<textarea class="form-control" rows=10 cols=100 id="message" name="message" placeholder="Type your message here."></textarea>
+
+			<br>
+
+			<input type="submit" class="btn btn-primary">
+	</form>
+	</div>
+</div>
+
+	</body>
+</body>
+</html>
